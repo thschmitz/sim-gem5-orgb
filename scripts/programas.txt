@@ -1,0 +1,7 @@
+# Programas simulados pelo scripts/simular.sh
+# Formato: nome  executável (a partir da pasta do trabalho)  argumentos
+# Linhas com executável que ainda não existe são puladas com um aviso.
+
+fft        programas/fft/fft                  4096 30     # iterativa; ~27 M instruções
+matmul     programas/matmul/matmul                         # gcc -O2 -static -DN=160 -DORDER=0 (ijk)
+ordenacao  programas/ordenacao/ordenacao      100000 periodo6 desvio   # 6 faixas intercaladas: padrão que só preditores com histórico aprendem

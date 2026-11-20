@@ -1,0 +1,2 @@
+configs/fixa + L1D.size+L1D.data_latency=64kB+3
+(width=4; SQEntries=24; numPhysFloatRegs=144; numIQEntries=64)

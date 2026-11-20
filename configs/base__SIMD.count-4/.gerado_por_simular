@@ -1,0 +1,2 @@
+configs/base + SIMD.count=4
+(base)

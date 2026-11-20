@@ -1,0 +1,9 @@
+# E1: variantes do matmul (todas com N=160, gcc -O2 -static; mesmo checksum)
+# Compilar em programas/matmul/:
+#   gcc -O2 -static -DN=160 -DORDER=0 -DPAD=1  matmul.c -o matmul_pad
+#   gcc -O2 -static -DN=160 -DORDER=1          matmul.c -o matmul_ikj
+#   gcc -O2 -static -DN=160 -DORDER=2 -DBS=32  matmul.c -o matmul_blk
+matmul      programas/matmul/matmul          # ijk, PAD=0 (o da campanha: reaproveitado)
+matmul_pad  programas/matmul/matmul_pad      # ijk, 1 int de padding por linha
+matmul_ikj  programas/matmul/matmul_ikj      # ikj (B percorrida por linha)
+matmul_blk  programas/matmul/matmul_blk      # blocada, BS=32

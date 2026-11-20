@@ -1,0 +1,26 @@
+# VM (arquivos enormes)
+vm/
+*.ova
+*.zip
+
+# Executáveis compilados (o código-fonte .c fica versionado)
+programas/*/*
+!programas/*/*.c
+!programas/*/*.h
+!programas/*/Makefile
+
+# Saídas brutas do gem5 (grandes); a tabela e os gráficos ficam versionados
+resultados/*/*/
+m5out/
+
+# Python / Office
+__pycache__/
+*.pyc
+~$*
+.~lock.*
+
+# Pastas temporárias do scripts/simular.py
+configs/.tmp_*
+
+# Instaladores (não versionar)
+*.deb

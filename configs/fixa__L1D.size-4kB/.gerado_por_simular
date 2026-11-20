@@ -1,0 +1,2 @@
+configs/fixa + L1D.size=4kB
+(width=4; SQEntries=24; numPhysFloatRegs=144; numIQEntries=64)

@@ -1,0 +1,4 @@
+width=4
+SQEntries=24
+numPhysFloatRegs=144
+numIQEntries=64

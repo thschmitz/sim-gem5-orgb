@@ -1,0 +1,9 @@
+# E6: quanto das instruções medidas é preparação (libc, geração da entrada, validação)
+# Compilar: gcc -O2 -static -DSO_PREPARO ordenacao.c -o ordenacao_preparo
+#           gcc -O2 -static -DN=160 -DORDER=0 -DSO_PREPARO matmul.c -o matmul_preparo
+fft                programas/fft/fft                      4096 30
+fft_1rep           programas/fft/fft                      4096 1
+matmul             programas/matmul/matmul
+matmul_preparo     programas/matmul/matmul_preparo
+ordenacao          programas/ordenacao/ordenacao          100000 periodo6 desvio
+ordenacao_preparo  programas/ordenacao/ordenacao_preparo  100000 periodo6 desvio

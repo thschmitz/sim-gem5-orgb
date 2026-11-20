@@ -1,0 +1,2 @@
+configs/base + L1D.size=16kB
+(base)

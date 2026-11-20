@@ -1,0 +1,2 @@
+configs/fixa + IntALU.count+Mem.count+numPhysIntRegs=4+2+192
+(width=4; SQEntries=24; numPhysFloatRegs=144; numIQEntries=64)
