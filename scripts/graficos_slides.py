@@ -324,7 +324,7 @@ ax.set_xlim(lo - 1.0, hi + 1.0); ax.set_ylim(-0.6, 3.6)
 ax.tick_params(length=0)
 ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: br(v, 0)))
 ax.set_xlabel("tempo da ordenação (ms)", fontsize=9.5, color=MUTED)
-fig.text(0.02, 0.965, "Ordenação: tempo com e sem o desvio na partição", fontsize=12, fontweight="bold",
+fig.text(0.02, 0.965, "Ordenação: partição com if (v[j] < pivô) vs. sem desvio (branchless)", fontsize=12, fontweight="bold",
          color=INK, va="top")
 legenda(fig, 0.02, 0.84, [("com desvio (if)", COR["ordenacao"]), ("sem desvio (setl, +14% instruções)", INK)], fs=9)
 salvar(fig, "p2_semdesvio.png")
